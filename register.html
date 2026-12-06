@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>BookNest</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="borrowing.html">Borrow Books</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="form-box">
+
+        <h1>Create Your Account</h1>
+
+        <form id="registerForm">
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                id="fullName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label>Phone Number</label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter phone number"
+                required
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Create password"
+                minlength="6"
+                required
+            >
+
+            <h3>Book Preferences</h3>
+
+            <label>Select Your Favourite Category</label>
+
+            <select id="preference" required>
+
+                <option value="">Choose a category</option>
+
+                <option value="Fiction">Fiction</option>
+
+                <option value="Fantasy">Fantasy</option>
+
+                <option value="Science">Science</option>
+
+                <option value="Mystery">Mystery</option>
+
+                <option value="Self Help">Self Help</option>
+
+                <option value="Technology">Technology</option>
+
+            </select>
+
+            <button type="submit" class="btn">
+                Register Now
+            </button>
+
+        </form>
+
+        <p>
+            Already registered?
+            <a href="login.html">Login here</a>
+        </p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

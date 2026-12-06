@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Borrow Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>BookNest</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="borrowing.html">Borrow Books</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="container">
+
+        <h1>Borrow Your Favourite Books</h1>
+
+        <input
+            type="text"
+            id="searchBook"
+            placeholder="Search for a book..."
+        >
+
+        <div class="book-container" id="bookList">
+
+            <div class="book-card" data-title="The Great Gatsby">
+                <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg" alt="The Great Gatsby">
+
+                <h3>The Great Gatsby</h3>
+
+                <p>F. Scott Fitzgerald</p>
+
+                <p>Category: Fiction</p>
+
+                <button class="btn borrow-btn" data-book="The Great Gatsby">
+                    Borrow Book
+                </button>
+            </div>
+
+            <div class="book-card" data-title="Harry Potter">
+                <img src="https://covers.openlibrary.org/b/id/12547191-L.jpg" alt="Harry Potter">
+
+                <h3>Harry Potter</h3>
+
+                <p>J.K. Rowling</p>
+
+                <p>Category: Fantasy</p>
+
+                <button class="btn borrow-btn" data-book="Harry Potter">
+                    Borrow Book
+                </button>
+            </div>
+
+            <div class="book-card" data-title="The Alchemist">
+                <img src="https://covers.openlibrary.org/b/id/11153223-L.jpg" alt="The Alchemist">
+
+                <h3>The Alchemist</h3>
+
+                <p>Paulo Coelho</p>
+
+                <p>Category: Fiction</p>
+
+                <button class="btn borrow-btn" data-book="The Alchemist">
+                    Borrow Book
+                </button>
+            </div>
+
+            <div class="book-card" data-title="Atomic Habits">
+                <img src="https://covers.openlibrary.org/b/id/11176345-L.jpg" alt="Atomic Habits">
+
+                <h3>Atomic Habits</h3>
+
+                <p>James Clear</p>
+
+                <p>Category: Self Help</p>
+
+                <button class="btn borrow-btn" data-book="Atomic Habits">
+                    Borrow Book
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

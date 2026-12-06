@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Reviews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>BookNest</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="borrowing.html">Borrow Books</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="container">
+
+        <h1>Book Reviews</h1>
+
+        <p>Share your thoughts about the books you read.</p>
+
+        <div class="form-box">
+
+            <h2>Write a Review</h2>
+
+            <form id="reviewForm">
+
+                <label>Your Name</label>
+
+                <input
+                    type="text"
+                    id="reviewName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label>Book Name</label>
+
+                <input
+                    type="text"
+                    id="reviewBook"
+                    placeholder="Enter book name"
+                    required
+                >
+
+                <label>Rating</label>
+
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option value="5">5 Stars</option>
+                    <option value="4">4 Stars</option>
+                    <option value="3">3 Stars</option>
+                    <option value="2">2 Stars</option>
+                    <option value="1">1 Star</option>
+                </select>
+
+                <label>Your Review</label>
+
+                <textarea
+                    id="reviewText"
+                    placeholder="Write your review..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Submit Review
+                </button>
+
+            </form>
+
+        </div>
+
+        <h2>Recent Reviews</h2>
+
+        <div id="reviewList"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 BookNest. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
